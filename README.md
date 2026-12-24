@@ -1,4 +1,9 @@
 <div align="center">
+  <img src="images/profile-banner.png" width="100%" alt="Mallela Obul Reddy Developer Banner">
+</div>
+
+<br>
+<div align="center">
 
 # 👋 Hi, I'm Mallela Obul Reddy
 
